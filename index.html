@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mumma 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- Heart Particles Background -->
+    <canvas id="heartCanvas"></canvas>
+
+    <header>
+        <div class="audio-control" id="audioToggle">
+            <span class="music-icon">🎵</span>
+            <audio id="bgMusic" loop>
+                <source src="https://www.chosic.com/wp-content/uploads/2021/04/Happy-Birthday-to-You-Instrumental.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="reveal">
+            <div class="container">
+                <h1 class="font-heading">Happy Birthday Mumma 💖</h1>
+                <p class="subheading">To the strongest, sweetest, most beautiful soul in my life.</p>
+                <div class="age-container">
+                    <span id="realAge" class="crossed-out">44 years old</span>
+                    <h2 class="sweet-16">🎉 “But today… it’s her Sweet 16th Birthday!” 💖✨</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section id="gallery" class="reveal">
+            <div class="container">
+                <h2 class="font-heading">Memories of Love</h2>
+                <div class="gallery-grid">
+                    <!-- Images will be injected here via script or added manually -->
+                    <div class="polaroid" style="--delay: 0.1s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.46 (2).jpeg" alt="Memory 1">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.2s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.47 (1).jpeg" alt="Memory 2">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.3s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.47 (2).jpeg" alt="Memory 3">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.4s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.47.jpeg" alt="Memory 4">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.5s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.48 (1).jpeg" alt="Memory 5">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.6s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.48.jpeg" alt="Memory 6">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.7s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.49 (1).jpeg" alt="Memory 7">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.8s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.49 (2).jpeg" alt="Memory 8">
+                    </div>
+                    <div class="polaroid" style="--delay: 0.9s">
+                        <img src="WhatsApp Image 2026-02-25 at 17.45.49.jpeg" alt="Memory 9">
+                    </div>
+                </div>
+                <p class="gallery-caption">“Every picture tells a story of love.”</p>
+            </div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section id="love-letter" class="reveal">
+            <div class="container letter-box">
+                <div id="typewriter" class="font-serif"></div>
+                <div class="floating-hearts-container"></div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="reveal">
+            <div class="container">
+                <h2 class="font-heading">The Journey of a Queen</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🎀</div>
+                        <div class="timeline-content">
+                            <h3>1982</h3>
+                            <p>A queen was born</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">💖</div>
+                        <div class="timeline-content">
+                            <h3>2000s</h3>
+                            <p>Became someone’s whole world</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🌟</div>
+                        <div class="timeline-content">
+                            <h3>Today</h3>
+                            <p>Still glowing like Sweet 16</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Surprise Section -->
+        <section id="surprise" class="reveal">
+            <div class="container">
+                <button id="hugBtn" class="hug-button">Click for a Birthday Hug 🤗</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="lightboxImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
